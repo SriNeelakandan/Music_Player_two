@@ -41,3 +41,5 @@ Internet, microphone, photo, video, location and file-write permissions are bloc
 - [ ] Drag a song onto a playlist
 - [ ] Theme stays after restarting
 - [ ] Everything works in airplane mode
+
+Rebuilding Android APK workflow.
